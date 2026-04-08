@@ -1,0 +1,164 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #eef2ff, #f8fafc);
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+
+.title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.title::after {
+  content: "";
+  width: 80px;
+  height: 4px;
+  background: #6366f1;
+  display: block;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+.tours {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+
+.img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+
+.tour-price {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #22c55e;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+
+.tour-info {
+  padding: 1.2rem;
+}
+
+.tour-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.tour-description {
+  font-size: 0.9rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+
+.readmore {
+  color: #6366f1;
+  cursor: pointer;
+  font-weight: 500;
+  margin-left: 5px;
+}
+
+.readmore:hover {
+  text-decoration: underline;
+}
+
+
+.btn-red {
+  width: 85%;
+  margin: 1rem auto 1.2rem;
+  padding: 0.6rem;
+  border: none;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.btn-red:hover {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+  transform: scale(1.05);
+}
+
+
+.refresh {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.refresh p {
+  font-size: 1.8rem;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.reset {
+  padding: 0.6rem 1.5rem;
+  border: none;
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.reset:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+}
